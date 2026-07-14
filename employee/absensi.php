@@ -22,7 +22,7 @@ $result = $stmt->get_result();
                 <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
                     <div>
                         <h2 class="fw-bold text-primary mb-1">Riwayat Absensi</h2>
-                        <p class="text-muted mb-0">Daftar kehadiran Anda di PT Aulia Rahmawati</p>
+                        <p class="text-muted mb-0">Daftar kehadiran Anda di PT. JAYA ABADI</p>
                     </div>
                     <div class="icon-shape bg-primary bg-opacity-10 text-primary rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 60px; height: 60px;">
                         <i class="bi bi-calendar-check fs-2"></i>

@@ -12,7 +12,7 @@ include __DIR__ . '/../includes/header.php';
     <div class="col-lg-10 text-center">
         <h1 class="display-3 fw-bold mb-3" style="background: linear-gradient(120deg, var(--primary-color), #224abe); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Admin Dashboard</h1>
         <p class="lead text-secondary mb-4 mx-auto" style="max-width: 700px;">
-            Sistem Manajemen Absensi & Geolocation PT Aulia Rahmawati.
+            Sistem Manajemen Absensi & Geolocation PT. JAYA ABADI.
         </p>
         <div class="d-flex justify-content-center gap-3 flex-wrap dashboard-actions">
             <a href="scan.php" class="btn btn-primary btn-lg shadow-lg px-5 py-3 rounded-pill hover-scale">

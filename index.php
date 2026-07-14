@@ -16,7 +16,7 @@ if (isset($_SESSION['role'])) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sistem Absensi PT Aulia Rahmawati</title>
+    <title>Sistem Absensi PT. JAYA ABADI</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
@@ -134,7 +134,7 @@ if (isset($_SESSION['role'])) {
             <div class="d-inline-block bg-white p-3 rounded-circle shadow-sm mb-3">
                 <i class="bi bi-building-check text-primary" style="font-size: 3rem;"></i>
             </div>
-            <h1 class="fw-bold text-dark">PT. AULIA RAHMAWATI</h1>
+            <h1 class="fw-bold text-dark">PT. JAYA ABADI</h1>
             <p class="text-muted lead">Sistem Absensi & Geolocation Management</p>
         </div>
 
@@ -162,7 +162,7 @@ if (isset($_SESSION['role'])) {
         </div>
 
         <div class="text-center mt-5 text-muted small">
-            &copy; <?php echo date('Y'); ?> PT. Aulia Rahmawati. All rights reserved.
+            &copy; <?php echo date('Y'); ?> PT. JAYA ABADI. All rights reserved.
         </div>
     </div>
 </body>
