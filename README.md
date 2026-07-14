@@ -2,13 +2,13 @@
 
 Sistem absensi karyawan berbasis PHP Native, QR Code dinamis, validasi lokasi, dan dashboard admin. Aplikasi ini dirancang untuk kebutuhan absensi sederhana di lingkungan kantor/pabrik dengan validasi radius lokasi dan token harian yang ditandatangani menggunakan HMAC.
 
-![Portal Website](docs/screenshots/portal.png)
+![Portal Website](docs/screenshots/portal-jaya-abadi.png)
 
 ## Tampilan Website
 
 ### Portal Utama
 
-![Portal Utama](docs/screenshots/portal.png)
+![Portal Utama](docs/screenshots/portal-jaya-abadi.png)
 
 ### Login Admin
 
