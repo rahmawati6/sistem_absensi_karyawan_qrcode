@@ -54,8 +54,19 @@ if (isset($_SESSION['role'])) {
         .fw-bold { font-weight: 700; }
         .shadow-sm { box-shadow: 0 0.125rem 0.5rem rgba(0,0,0,0.08); }
         .rounded-circle { border-radius: 50%; }
-        .row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; max-width: 920px; margin-left: auto; margin-right: auto; }
-        .row > * { min-width: 0; }
+        .portal-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(280px, 360px));
+            gap: 1.5rem;
+            justify-content: center;
+            max-width: 920px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .portal-grid > * {
+            min-width: 0;
+            width: 100%;
+        }
         .justify-content-center { justify-content: center; }
         .card { background: #fff; box-shadow: 0 0.125rem 0.5rem rgba(0,0,0,0.08); }
         .h-100 { height: 100%; }
@@ -98,7 +109,7 @@ if (isset($_SESSION['role'])) {
         .bg-admin { background: linear-gradient(135deg, #1a1c23, #2d3748); color: white; }
         .bg-employee { background: linear-gradient(135deg, #4e73df, #224abe); color: white; }
         @media (max-width: 767.98px) {
-            .row { grid-template-columns: 1fr; }
+            .portal-grid { grid-template-columns: minmax(0, 1fr); }
         }
         h1 {
             font-size: clamp(1.55rem, 5vw, 2.5rem);
@@ -138,7 +149,7 @@ if (isset($_SESSION['role'])) {
             <p class="text-muted lead">Sistem Absensi & Geolocation Management</p>
         </div>
 
-        <div class="row justify-content-center g-4">
+        <div class="portal-grid">
             <div class="col-md-5 col-lg-4">
                 <div class="card h-100 portal-card shadow-sm text-center p-5" onclick="location.href='admin/login.php'">
                     <div class="icon-box bg-admin shadow">
