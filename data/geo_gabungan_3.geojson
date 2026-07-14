@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "geo_gabungan_3",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"xy_coordinate_resolution": 1e-15,
+"features": [
+{ "type": "Feature", "properties": { "id": 1, "nama_unit": "pabrik_1", "k_produk": 1000, "foto": null, "k_product": null, "nama_unik": null, "layer": "PABRIK_A", "path": "PABRIK_A.shp" }, "geometry": { "type": "MultiPolygon", "coordinates": [ [ [ [ 106.993385741574016, -6.365153300533229 ], [ 106.993170959445763, -6.36501788085406 ], [ 106.99330490959025, -6.364765403390788 ], [ 106.9935220012038, -6.364887051638585 ], [ 106.9935220012038, -6.364887051638585 ], [ 106.9935220012038, -6.364887051638585 ], [ 106.993385741574016, -6.365153300533229 ] ] ] ] } },
+{ "type": "Feature", "properties": { "id": 2, "nama_unit": "pabrik_2", "k_produk": null, "foto": null, "k_product": 500, "nama_unik": null, "layer": "PABRIK_B", "path": "PABRIK_B.shp" }, "geometry": { "type": "MultiPolygon", "coordinates": [ [ [ [ 106.993308373818138, -6.364765403390788 ], [ 106.993382277346129, -6.364597850096653 ], [ 106.993585512048142, -6.364675888624009 ], [ 106.993518536975913, -6.364880165889478 ], [ 106.993308373818138, -6.364765403390788 ] ] ] ] } },
+{ "type": "Feature", "properties": { "id": 3, "nama_unit": null, "k_produk": 2500, "foto": null, "k_product": null, "nama_unik": "pabrik_3", "layer": "PABRIK_C", "path": "PABRIK_C.shp" }, "geometry": { "type": "MultiPolygon", "coordinates": [ [ [ [ 106.993167495217875, -6.365008699857571 ], [ 106.992948094119086, -6.36483426089308 ], [ 106.993172114188354, -6.364485382786372 ], [ 106.993382277346129, -6.364593259594676 ], [ 106.993167495217875, -6.365008699857571 ] ] ] ] } }
+]
+}

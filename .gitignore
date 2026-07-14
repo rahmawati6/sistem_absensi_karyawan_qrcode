@@ -1,0 +1,31 @@
+# OS/editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+cache/
+
+# Local environment files
+.env
+.env.*
+
+# Dependencies, if added later
+vendor/
+node_modules/
+
+# Database/runtime backups
+*.bak
+*.backup
+*.sql.gz
+
+# Local generated exports
+exports/
+storage/
